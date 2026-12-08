@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+.venv-1/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated project outputs and runtime artifacts
+Projects/outputs/
+Projects/sessions/
+Projects/rag_index.json
